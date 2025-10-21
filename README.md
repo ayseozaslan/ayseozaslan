@@ -1,4 +1,8 @@
-## Hi there 👋
+  ## Hi there 👋
+
+- 👋 Hi, I’m Ayşe Özaslan
+- 🌱 I am currently learning a mobile application with Kotlin and Jetpack Compose.
+- 📫 You can reach me on ozaslanaysee@gmail.com
 
 <!--
 **ayseozaslan/ayseozaslan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
